@@ -1,0 +1,7 @@
+interface:
+  display_name: "Design Critic"
+  short_description: "Review UI quality, originality, craft, and clarity"
+  default_prompt: "Use $design-critic to review this user-facing iteration and write a rubric-based design verdict into the long-running artifacts."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Loop Director"
+  short_description: "Single entrypoint for the long-running skill loop"
+  default_prompt: "Use $loop-director to initialize or continue the long-running loop for this repo and route into the correct next phase."
+
+policy:
+  allow_implicit_invocation: false

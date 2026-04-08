@@ -1,0 +1,7 @@
+interface:
+  display_name: "QA Evaluator"
+  short_description: "Contract-based QA verdicts and retest blockers"
+  default_prompt: "Use $qa-evaluator to judge the current iteration against its contract and write a clear QA verdict into the long-running artifacts."
+
+policy:
+  allow_implicit_invocation: false

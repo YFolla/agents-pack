@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Planner"
+  short_description: "Seed durable specs, contracts, and loop state"
+  default_prompt: "Use $project-planner to turn this brief into a project spec, first iteration contract, and initialized long-running artifact set."
+
+policy:
+  allow_implicit_invocation: false

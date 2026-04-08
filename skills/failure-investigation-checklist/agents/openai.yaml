@@ -1,0 +1,7 @@
+interface:
+  display_name: "Failure Investigation Checklist"
+  short_description: "Turn a failure into a bounded next move"
+  default_prompt: "Use $failure-investigation-checklist to diagnose this failure, recommend the smallest fix, and name the right next owner."
+
+policy:
+  allow_implicit_invocation: false

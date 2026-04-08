@@ -1,0 +1,36 @@
+{
+  "version": "0.1.0",
+  "core_workflow_skills": [
+    "project-planner",
+    "implementation-builder",
+    "design-critic",
+    "qa-evaluator",
+    "handoff-writer",
+    "loop-director"
+  ],
+  "specialist_skills": [
+    "agency-frontend-developer",
+    "agency-backend-architect",
+    "agency-senior-project-manager",
+    "agency-reality-checker",
+    "agency-evidence-collector",
+    "agency-api-tester",
+    "agency-devops-automator",
+    "agency-experiment-tracker"
+  ],
+  "support_skills": [
+    "delivery-readiness-review",
+    "delivery-routing-checklist",
+    "implementation-issue-format",
+    "qa-signoff-checklist",
+    "failure-investigation-checklist",
+    "docs-alignment-checklist"
+  ],
+  "agents": [
+    "delivery-lead",
+    "product-manager",
+    "release-reviewer",
+    "failure-investigator",
+    "technical-writer"
+  ]
+}

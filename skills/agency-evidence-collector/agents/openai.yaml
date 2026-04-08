@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency Evidence Collector"
+  short_description: "Collect proof, screenshots, and bug evidence"
+  default_prompt: "Use $agency-evidence-collector to gather screenshots, logs, and concrete proof for a bug report or QA review."
+
+policy:
+  allow_implicit_invocation: false

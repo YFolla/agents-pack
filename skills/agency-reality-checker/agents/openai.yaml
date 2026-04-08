@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency Reality Checker"
+  short_description: "Evidence-first QA, release review, and blocker triage"
+  default_prompt: "Use $agency-reality-checker to pressure-test a bug fix or release claim, list missing evidence, and issue a pass, blocked, or fail verdict."
+
+policy:
+  allow_implicit_invocation: false

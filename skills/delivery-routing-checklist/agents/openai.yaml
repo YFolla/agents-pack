@@ -1,0 +1,7 @@
+interface:
+  display_name: "Delivery Routing Checklist"
+  short_description: "Pick the next owner for a bounded slice"
+  default_prompt: "Use $delivery-routing-checklist to pick the right next owner for this slice and state the evidence expected back."
+
+policy:
+  allow_implicit_invocation: false

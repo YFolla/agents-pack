@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency Frontend Developer"
+  short_description: "Frontend UI build, state, accessibility, and polish"
+  default_prompt: "Use $agency-frontend-developer to plan or implement frontend UI work, including loading states, accessibility, and responsive behavior."
+
+policy:
+  allow_implicit_invocation: false

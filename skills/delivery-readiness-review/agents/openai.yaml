@@ -1,0 +1,7 @@
+interface:
+  display_name: "Delivery Readiness Review"
+  short_description: "Check whether a slice is ready to start"
+  default_prompt: "Use $delivery-readiness-review to confirm this slice is bounded, owned, and verification-ready before implementation begins."
+
+policy:
+  allow_implicit_invocation: false

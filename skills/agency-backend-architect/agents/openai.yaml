@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency Backend Architect"
+  short_description: "Backend APIs, data models, resilience, and scale"
+  default_prompt: "Use $agency-backend-architect to design service boundaries, APIs, data models, retries, and operational tradeoffs."
+
+policy:
+  allow_implicit_invocation: false

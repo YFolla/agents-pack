@@ -1,0 +1,7 @@
+interface:
+  display_name: "Docs Alignment Checklist"
+  short_description: "Update docs only when behavior is validated"
+  default_prompt: "Use $docs-alignment-checklist to update these docs from validated behavior and call out any remaining caveats clearly."
+
+policy:
+  allow_implicit_invocation: false

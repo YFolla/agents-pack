@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency API Tester"
+  short_description: "Test API behavior, security, performance, and risk"
+  default_prompt: "Use $agency-api-tester to evaluate an API for contract correctness, auth risks, performance, and release readiness."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,26 @@
+# Iteration {{ITERATION}} Contract
+
+## Goal
+
+{{CURRENT_GOAL}}
+
+## In Scope
+
+- Define one bounded slice of work.
+
+## Acceptance Checks
+
+- Add checks that a reviewer can actually validate.
+
+## Evidence Required
+
+- Screenshots, logs, tests, or behavior proof as needed.
+
+## Review Modes
+
+{{REVIEW_MODES}}
+
+## Stop Conditions
+
+- Stop when the bounded slice is coherent and reviewable.
+- Do not silently absorb extra backlog into this iteration.

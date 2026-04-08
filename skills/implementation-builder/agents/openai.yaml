@@ -1,0 +1,7 @@
+interface:
+  display_name: "Implementation Builder"
+  short_description: "Execute one bounded artifact-driven iteration"
+  default_prompt: "Use $implementation-builder to execute the current iteration contract and route the work cleanly into review or handoff."
+
+policy:
+  allow_implicit_invocation: false

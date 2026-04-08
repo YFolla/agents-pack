@@ -1,0 +1,7 @@
+interface:
+  display_name: "Handoff Writer"
+  short_description: "Create fresh-thread resumes and next-step handoffs"
+  default_prompt: "Use $handoff-writer to write a clean resume packet for the next Codex thread or automation run."
+
+policy:
+  allow_implicit_invocation: false

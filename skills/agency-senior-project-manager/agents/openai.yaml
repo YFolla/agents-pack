@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency Senior Project Manager"
+  short_description: "Turn specs into scoped tasks and acceptance criteria"
+  default_prompt: "Use $agency-senior-project-manager to turn a product brief or feature spec into scoped implementation tasks with quoted requirements, acceptance criteria, and surfaced open questions."
+
+policy:
+  allow_implicit_invocation: false

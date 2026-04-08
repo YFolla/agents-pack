@@ -1,0 +1,27 @@
+# {{PROJECT_TITLE}}
+
+## Brief
+
+{{BRIEF}}
+
+## Goals
+
+- Clarify the product goal.
+- Define the main user value.
+- Capture the main technical or operational constraints.
+
+## Constraints
+
+- Time, scope, and quality constraints go here.
+- List stack or environment limits only when known.
+
+## Success Criteria
+
+- State what a reviewer should see when the work is done.
+- Keep these concrete enough for later contract and QA work.
+
+## Initial Backlog
+
+- First bounded iteration
+- Next high-value follow-up
+- Risks or unknowns that need explicit tracking

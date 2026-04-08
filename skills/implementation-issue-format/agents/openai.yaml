@@ -1,0 +1,7 @@
+interface:
+  display_name: "Implementation Issue Format"
+  short_description: "Turn findings into one bounded issue"
+  default_prompt: "Use $implementation-issue-format to turn these findings into one scoped implementation issue with acceptance criteria and a validation plan."
+
+policy:
+  allow_implicit_invocation: false

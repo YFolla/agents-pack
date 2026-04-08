@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency DevOps Automator"
+  short_description: "CI/CD, deploy safety, monitoring, and ops automation"
+  default_prompt: "Use $agency-devops-automator to design or review CI/CD pipelines, deployment strategy, rollback safety, and observability."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agency Experiment Tracker"
+  short_description: "Design experiments, metrics, and decision-ready results"
+  default_prompt: "Use $agency-experiment-tracker to define an experiment, set success metrics, and summarize the decision from the results."
+
+policy:
+  allow_implicit_invocation: false
