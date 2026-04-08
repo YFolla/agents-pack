@@ -41,7 +41,7 @@ def main() -> int:
     all_skills = (
         manifest["core_workflow_skills"]
         + manifest["specialist_skills"]
-        + manifest["support_skills"]
+        + manifest.get("support_skills", [])
     )
     all_agents = manifest["agents"]
 
@@ -61,18 +61,9 @@ def main() -> int:
     readme = read_text(ROOT / "README.md")
     for required_heading in [
         "## Included in v1",
-        "## Intentionally excluded in v1",
         "## Validate the pack",
     ]:
         require(required_heading in readme, f"README missing heading: {required_heading}")
-
-    for required_exclusion in [
-        "enterprise-rag-architect",
-        "retrieval-evaluator",
-        "agency-lsp-index-engineer",
-        "Paperclip and MimicMe",
-    ]:
-        require(required_exclusion in readme, f"README missing exclusion note: {required_exclusion}")
 
     bundle_map = read_text(ROOT / "docs" / "v1-bundle.md")
     for entry in all_skills + all_agents:

@@ -18,14 +18,6 @@
     "agency-devops-automator",
     "agency-experiment-tracker"
   ],
-  "support_skills": [
-    "delivery-readiness-review",
-    "delivery-routing-checklist",
-    "implementation-issue-format",
-    "qa-signoff-checklist",
-    "failure-investigation-checklist",
-    "docs-alignment-checklist"
-  ],
   "agents": [
     "delivery-lead",
     "product-manager",

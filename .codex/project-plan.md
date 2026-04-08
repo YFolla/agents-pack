@@ -30,7 +30,7 @@ Publish a founder-friendly v1 pack of reusable skills and agent prompts from `Ag
   - `agency-api-tester`
   - `agency-devops-automator`
   - `agency-experiment-tracker`
-- Add a small set of generalized support skills and agent prompts that work outside the MimicMe and Paperclip pilot context.
+- Add a small set of generalized agent prompts that stand on their own without extra checklist-only skills.
 - Add public-facing docs and one local validator.
 
 ## Deferred

@@ -30,17 +30,6 @@ These form the reusable operating system of the pack.
 
 These are the first practical add-ons for product and engineering work.
 
-## Support skills
-
-- `delivery-readiness-review`
-- `delivery-routing-checklist`
-- `implementation-issue-format`
-- `qa-signoff-checklist`
-- `failure-investigation-checklist`
-- `docs-alignment-checklist`
-
-These give the generalized agent prompts a lightweight operating vocabulary without dragging in the whole pilot package.
-
 ## Agent prompts
 
 - `delivery-lead`
@@ -49,7 +38,7 @@ These give the generalized agent prompts a lightweight operating vocabulary with
 - `failure-investigator`
 - `technical-writer`
 
-These are generalized from the stronger pilot roles, with the MimicMe and Paperclip assumptions removed.
+These are generalized from the stronger pilot roles, with the MimicMe and Paperclip assumptions removed. Their lightweight operating checklists are embedded directly in the prompt files instead of being split into separate micro-skills.
 
 ## Held for later
 

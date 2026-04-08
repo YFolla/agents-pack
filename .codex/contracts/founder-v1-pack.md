@@ -7,7 +7,6 @@ Create a deliberate public starter pack that founders can browse, copy from, and
 ## Included
 
 - 14 reusable public skills copied into `skills/`
-- 6 generalized support skills added in `skills/`
 - 5 generalized agent prompts added in `agents/`
 - public-facing documentation in `README.md` and `docs/v1-bundle.md`
 - one repo-local validation script in `scripts/validate_pack.py`
@@ -35,7 +34,7 @@ The check must confirm:
 - every manifest agent has `AGENTS.md`
 - every public skill remains explicit-only
 - the bundle map mentions every included skill and agent
-- the README explains both the included v1 scope and the intentional exclusions
+- the README explains the included v1 scope and usage clearly
 - internal directories such as `src`, `dist`, `fixtures`, `tests`, and `tools` are absent
 
 ## Done Gate

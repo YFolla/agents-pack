@@ -26,15 +26,6 @@ This repo is intentionally small. It packages the reusable planning, implementat
 - `agency-devops-automator`
 - `agency-experiment-tracker`
 
-### Agent support skills
-
-- `delivery-readiness-review`
-- `delivery-routing-checklist`
-- `implementation-issue-format`
-- `qa-signoff-checklist`
-- `failure-investigation-checklist`
-- `docs-alignment-checklist`
-
 ### Generalized agent prompts
 
 - `delivery-lead`
@@ -42,16 +33,6 @@ This repo is intentionally small. It packages the reusable planning, implementat
 - `release-reviewer`
 - `failure-investigator`
 - `technical-writer`
-
-## Intentionally excluded in v1
-
-- The converter and publishing project from `Agency`
-- The Paperclip and MimicMe pilot package
-- `enterprise-rag-architect`
-- `retrieval-evaluator`
-- `agency-lsp-index-engineer`
-
-Those are strong assets, but they are either too internal, too toolchain-heavy, or too specialized for the first public pack.
 
 ## Repo layout
 
@@ -67,7 +48,7 @@ Each folder under `skills/` is a self-contained skill bundle with `SKILL.md` and
 
 The included skills are explicit-only by default. Invoke them intentionally with `$skill-name` or by selecting them in a compatible skills UI.
 
-The `agents/` directory is a prompt library. Treat those files as adaptable role definitions for your own company, repo, or operating cadence rather than as turnkey automation.
+The `agents/` directory is a prompt library. Treat those files as adaptable role definitions for your own company, repo, or operating cadence rather than as turnkey automation. Their operating checklists are embedded directly in the agent prompts so the pack stays tight.
 
 ## Validate the pack
 

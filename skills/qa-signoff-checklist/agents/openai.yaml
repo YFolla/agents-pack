@@ -1,7 +1,0 @@
-interface:
-  display_name: "QA Signoff Checklist"
-  short_description: "Issue an evidence-backed final signoff verdict"
-  default_prompt: "Use $qa-signoff-checklist to decide whether this slice is ready to sign off and state any remaining gaps clearly."
-
-policy:
-  allow_implicit_invocation: false
